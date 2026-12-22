@@ -1,7 +1,5 @@
 <div align="center">
-
-# MARIAM BUKHAIDZE
-
+  
 ### Frontend Developer · React · TypeScript
 
 *Turning ideas into interfaces.*
@@ -10,15 +8,11 @@
 
 </div>
 
----
-
 ## About
 
 Frontend Developer focused on **React, Next.js and TypeScript**.
 
 Enjoy turning requirements and designs into responsive, reusable interfaces and working closely with backend developers, QA engineers, designers, and product teams.
-
----
 
 ## Tech Stack
 
@@ -60,15 +54,7 @@ Claude · Codex · Antigravity
 
 ---
 
----
-
 <div align="center">
 
 <img src="https://github.com/maribukh/maribukh/raw/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
-
-<br />
-<br />
-
-<em>"Code is like humor. When you have to explain it, it’s bad."</em>
-
 </div>
