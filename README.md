@@ -60,47 +60,6 @@ Claude · Codex · Antigravity
 
 ---
 
-## Currently Focusing On
-
-- React & TypeScript
-- Frontend architecture
-- State management
-- Unit & integration testing
-- Reusable UI components
-- Performance and accessibility
-
----
-
-## Selected Projects
-
-### Professional Portfolio & Services Platform
-
-React 19 · TypeScript · Tailwind CSS · Supabase · Vercel
-
-A responsive portfolio and service platform with multilingual support, reusable UI components, API integration, database-backed orders, and performance-focused implementation.
-
-[Repository](https://github.com/maribukh/my-demo-profile) · [Live Demo](https://my-demo-profile.vercel.app)
-
-### Inventory Management
-
-React · Express · PostgreSQL
-
-Full-stack application for managing inventory and working with structured data.
-
-[Repository](https://github.com/maribukh/inventory-project_ITransition)
-
-### E-Commerce
-
-Angular 19 · TypeScript
-
-E-commerce application built with Angular and TypeScript.
-
-[Repository](https://github.com/Ruska-N/Final-Project-BTU)
-
-### More Projects
-
-[View all repositories →](https://github.com/maribukh?tab=repositories)
-
 ---
 
 <div align="center">
