@@ -16,9 +16,7 @@
 
 Frontend Developer focused on **React, Next.js and TypeScript**.
 
-I enjoy turning requirements and designs into responsive, reusable interfaces and working closely with backend developers, QA engineers, designers, and product teams.
-
-My current focus is improving frontend architecture, state management, testing, and writing clean, maintainable code.
+Enjoy turning requirements and designs into responsive, reusable interfaces and working closely with backend developers, QA engineers, designers, and product teams.
 
 ---
 
